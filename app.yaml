@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: jy
+owner: br3d0s
+package: .
